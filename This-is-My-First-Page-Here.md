@@ -21,3 +21,9 @@ Here is my text.
 
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
+
+<div align="left">
+	<a href="https://www.youtube.com/watch?v=MJGJLGMv5Lo">
+		<img src="https://img.youtube.com/vi/MJGJLGMv5Lo/o.jpg" style="width:100%;">
+	</a>
+</div>
