@@ -19,6 +19,5 @@ Here is my text.
 
 ## My Topic Subtitle
 
-### Heading 3
 
 [jordan.stanchev@jpdocu.com](mailto:jordan.stanchev@jpdocu.com)
