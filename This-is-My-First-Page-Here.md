@@ -3,7 +3,7 @@
 2. [My Topic Subtitle](#my-topic-subtitle)
 
 
-# Heading 1
+# My Topic Title
 Here is my text.
 
 
@@ -17,7 +17,7 @@ Here is my text.
 ![An image of a bird](https://github.com/EnacheElena/writing-sample-1/blob/main/bird.png)
 
 
-## Heading 2
+## My Topic Subtitle
 
 ### Heading 3
 
