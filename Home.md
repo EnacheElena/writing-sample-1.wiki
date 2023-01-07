@@ -9,7 +9,7 @@ Here is my text.
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
 
-![an image of a kitchen](https://github.com/EnacheElena/writing-sample-1/blob/main/kitchen.png)
+
 
 
 ## Heading 2
