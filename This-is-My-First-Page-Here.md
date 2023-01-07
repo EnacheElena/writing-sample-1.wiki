@@ -13,6 +13,12 @@ Here is my text.
 | Task | Use it to provide instructional information, answering the question “How to do this?” |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
+#Concept
+##Summary
+##Detailed Overview
+##Example
+
+
 
 ![An image of a bird](https://github.com/EnacheElena/writing-sample-1/blob/main/bird.png)
 
