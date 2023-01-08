@@ -53,7 +53,4 @@ You want to add numbers 4 and 5. Let's follow the steps:
 4. The second number you enter is 5
 5. Tap the = button
 
-
-
-
-## Reference: 
+![an image of a calculator](https://github.com/EnacheElena/writing-sample-1/blob/main/calculator.png)
