@@ -1,14 +1,14 @@
 ## Concept: What is Calculator app
 
 ### Summary
-Calculator app is an easy-to-use application that helps you to do mathematical operations.
+Calculator app is an easy-to-use application that helps you to perform arithmetical operations. Here you will find information about the calculator app.
 
 ### Detailed Overview
-Calculator App provides the following features:
-- Addition
-- Subtraction
-- Multiplication
-- Division
+This application allows you to perform arithmetical operations such as:
+- addition
+- subtraction
+- multiplication
+- division
 
 ### Example
 You can use The Calculator app effortlessly anytime you want to do mathematical operations.
@@ -20,26 +20,38 @@ Here you will find information about using the Calculator app. This is the best 
 ### Prerequisites
 You can use the Calculator app on your phone, tablet or laptop.
 
-### How to add numbers
-- Select the first number
-- Click on the + button
-- Select the second number
+### How to Add Numbers
+1. Start the application
+2. Enter the first number
+3. Tap the + button
 
-### How to subtract numbers
-- Select the first number
-- Click on the - button
-- Select the second number
+### How to Subtract Numbers
+1. Start the application
+2. Enter the first number
+3. Tap the - button
 
-### How to multiply numbers
-- Select the first number
-- Click on the * button
-- Select the second number
+### How to Multiply Numbers 
+1. Start the application
+2. Enter the first number
+3. Tap the * button
 
-### How to divide numbers
-- Select the first number
-- Click on the / button
-- Select the second number
+### How to Divide Numbers
+1. Start the application
+2. Enter the first number
+3. Tap the / button
 
-To conclude the operation click on the = button.
+To conclude the operation enter the second number, and then tap the = button.
+
+### Results
+The results you get in the end are the perfectly calculated numbers that you needed!
+
+### Example
+You want to add numbers 4 and 5. Let's follow the steps:
+1. Start the application
+2. The first number you enter is 4
+3. Tap the + button
+4. The second number you enter is 5
+5. Tap the = button
+
 
 ## Reference: 
