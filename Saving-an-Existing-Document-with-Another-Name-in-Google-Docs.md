@@ -21,8 +21,9 @@ You need to have a Google Docs document open.
 You now have a document with a brand new name.
 
 ### Example
-![image-1](https://github.com/EnacheElena/writing-sample-1/blob/main/here-1.png)
 ![image-2](https://github.com/EnacheElena/writing-sample-1/blob/main/here-2.png)
+
+![image-1](https://github.com/EnacheElena/writing-sample-1/blob/main/here-1.png)
 
 
 
