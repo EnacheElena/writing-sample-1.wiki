@@ -20,4 +20,5 @@ You need to have a Google Docs document open.
 You now have a document with a brand new name.
 
 ### Example
+![image](https://github.com/EnacheElena/writing-sample-1/blob/main/here.png)
   
