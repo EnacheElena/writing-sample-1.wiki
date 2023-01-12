@@ -1,6 +1,9 @@
-Table of Contents
-
-
+# Table of Contents
+1. [Summary](#Summary)
+2. [Prerequisites](#Prerequisites)
+3. [Steps](#Steps)
+4. [Result](#Result)
+5. [Example](#Example)
 
 ### Summary
 In this topic you will learn how to save an existing document with another name in Google Docs.
